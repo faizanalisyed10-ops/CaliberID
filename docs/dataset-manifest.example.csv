@@ -1,0 +1,2 @@
+recording_id,watch_id,caliber,audio_path,microphone,recording_date,orientation,case_type,duplicate_group
+example_recording_001,physical_watch_001,EXAMPLE_CALIBER_A,raw/your_recording.wav,example_microphone,2026-11-19,dial_up,example_case,
